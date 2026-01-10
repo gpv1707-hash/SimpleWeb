@@ -1,8 +1,25 @@
-h1{
-    background-color: aqua;
-    margin-left: 50px;
-  } 
+#container{
+    align-content: center;
+}
 
-  #btn{
-    margin-left: 100px;
-  }
+.chart-container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.image-container{
+    display: flex;
+    justify-content: center;
+}
+
+#temperature-container{
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 50px;
+    background-color: aqua;
+    font-style: italic;
+    font-weight: 900;
+    margin: 0 auto;
+    width: 50%;
+}
